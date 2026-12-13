@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extensions>
+  <details>
+    <title lang="EN">Retro &amp; Sci-Fi LMS Skins Collection</title>
+  </details>
+  <plugins>
+    <plugin name="MuthurSkin" version="1.1.0" minTarget="8.0.0" maxTarget="*">
+      <title lang="EN">MU-TH-UR 6000 Skin</title>
+      <desc lang="EN">1979 Alien MU-TH-UR 6000 CRT mainframe terminal web skin for Lyrion Music Server.</desc>
+      <url>https://github.com/monkinblue/lms-muthur-skin/releases/download/v1.1.0/MuthurSkin-1.1.0.zip</url>
+      <sha>6c16caa78a947935406c680b297f3f2d3939da8a</sha>
+      <creator>monkinblue</creator>
+      <link>https://github.com/monkinblue/lms-muthur-skin</link>
+      <category>skin</category>
+    </plugin>
+    <plugin name="HiFiSkin" version="1.1.0" minTarget="8.0.0" maxTarget="*">
+      <title lang="EN">Silverface Hi-Fi Skin</title>
+      <desc lang="EN">1970s Silverface Hi-Fi receiver and analog VU meter web skin for Lyrion Music Server.</desc>
+      <url>https://github.com/monkinblue/lms-hifi-skin/releases/download/v1.1.0/HiFiSkin-1.1.0.zip</url>
+      <sha>7750e27b6250d5c6162c181947ae9b8e6ac92164</sha>
+      <creator>monkinblue</creator>
+      <link>https://github.com/monkinblue/lms-hifi-skin</link>
+      <category>skin</category>
+    </plugin>
+    <plugin name="LcarsSkin" version="1.1.0" minTarget="8.0.0" maxTarget="*">
+      <title lang="EN">LCARS 47 Skin (TNG)</title>
+      <desc lang="EN">Star Trek: The Next Generation LCARS 47 mainframe terminal web skin for Lyrion Music Server.</desc>
+      <url>https://github.com/monkinblue/lms-lcars-skin/releases/download/v1.1.0/LcarsSkin-1.1.0.zip</url>
+      <sha>22abf029108df23e7eaeab371b349f2c018c2bdc</sha>
+      <creator>monkinblue</creator>
+      <link>https://github.com/monkinblue/lms-lcars-skin</link>
+      <category>skin</category>
+    </plugin>
+  </plugins>
+</extensions>
