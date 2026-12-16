@@ -19,13 +19,13 @@ Once installed, open any skin from any browser, phone, tablet, or TV on your LAN
 
 ---
 
-## Included Skins (v1.1.0)
+## Included Skins
 
-| Skin | Path | Aesthetic & Signature Features | Repository |
-| :--- | :--- | :--- | :--- |
-| **MU-TH-UR 6000** | `http://<lms-host>:9000/muthur/` | 1979 *Alien* CRT mainframe terminal with molded plastic bezel, P39 Green / P3 Amber / Lab White phosphor modes, harmonic oscilloscope, spinning magnetic data reels, `/` `INQUIRY>` command palette, and full-screen Telemetry screensaver. | [monkinblue/lms-muthur-skin](https://github.com/monkinblue/lms-muthur-skin) |
-| **Silverface SF-79 Hi-Fi** | `http://<lms-host>:9000/hifi/` | 1970s brushed aluminum & black glass stereo receiver with walnut side cheeks, dual dB + Watts (8Ω) backlit VU meters with peak-hold needle, clickable direct-drive turntable with Hi-Res `45 RPM` strobe, opt-in relay clicks, and dark-room Rack Lock VU screensaver. | [monkinblue/lms-hifi-skin](https://github.com/monkinblue/lms-hifi-skin) |
-| **LCARS 47 (TNG)** | `http://<lms-host>:9000/lcars/` | *Star Trek: The Next Generation* Enterprise-D Okuda console with 1-tap TNG / Sovereign / Red Alert palettes, 32-band subspace harmonic analyzer + warp core, interactive Enterprise-D Master Systems Display (MSD) multi-room sync matrix, and Docked Wall kiosk screensaver. | [monkinblue/lms-lcars-skin](https://github.com/monkinblue/lms-lcars-skin) |
+| Skin | Latest | Path | Aesthetic & Signature Features | Repository |
+| :--- | :--- | :--- | :--- | :--- |
+| **MU-TH-UR 6000** | `v1.1.0` | `http://<lms-host>:9000/muthur/` | 1979 *Alien* CRT mainframe terminal with molded plastic bezel, P39 Green / P3 Amber / Lab White phosphor modes, harmonic oscilloscope, spinning magnetic data reels, `/` `INQUIRY>` command palette, and full-screen Telemetry screensaver. | [monkinblue/lms-muthur-skin](https://github.com/monkinblue/lms-muthur-skin) |
+| **Silverface SF-79 Hi-Fi** | `v1.1.0` | `http://<lms-host>:9000/hifi/` | 1970s brushed aluminum & black glass stereo receiver with walnut side cheeks, dual dB + Watts (8Ω) backlit VU meters with peak-hold needle, clickable direct-drive turntable with Hi-Res `45 RPM` strobe, opt-in relay clicks, and dark-room Rack Lock VU screensaver. | [monkinblue/lms-hifi-skin](https://github.com/monkinblue/lms-hifi-skin) |
+| **LCARS 47 (TNG)** | `v1.2.0` | `http://<lms-host>:9000/lcars/` | *Star Trek: The Next Generation* Enterprise-D Okuda console with 1-tap TNG / Sovereign / Red Alert palettes, 32-band subspace harmonic analyzer + warp core, 10-deck interactive Enterprise-D Master Systems Display (MSD), Docked Wall controls, and Squeeze-LX `window.NativeReceiver` host callbacks. | [monkinblue/lms-lcars-skin](https://github.com/monkinblue/lms-lcars-skin) |
 
 ### Screenshots
 
